@@ -12,4 +12,4 @@
 ## Get started ##
 [Setting up Datarobot for Android in your IDE](Setup)
 
-[Lets get started - define the entities](Tutorial)
+[First contact](Tutorial)
