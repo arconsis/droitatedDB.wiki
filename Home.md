@@ -13,6 +13,8 @@ With an annotation based approach you are able to get a database up and running 
 
 
 ## Get started ##
+[Downloading the needed artifacts](Download)
+
 [Setting up Datarobot for Android in your IDE](Setup)
 
 [First contact](Tutorial)
