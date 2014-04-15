@@ -13,6 +13,8 @@ With the basic configuration done you probably want to create your first entity.
 
 After adding the primary key, add some more columns. For example a field of type String called name annotated with @Column. With this class Datarobot will generate the table user with two columns _id and name. 
 
+The resulting entity should look similar to the following.
+
 ```Java
 @Entity
 public class User {
@@ -28,8 +30,11 @@ public class User {
 ```
 
 Clean your project and you will find two classes, DB and UserContentProvider within your configured generated source directory of the Annotation Processing. 
+
 The DB class is the database schema containing information about the database like version and name as well as all containing tables and their relationships with each other.
+
 The UserContentProvider is a Android ContentProvider for the User entity, it can be used with a ContentResolver like any other ContentProvider. It is already registered within your AndroidManifest.xml. This is all done for you be adding the @Entity annotation. If you like to configure the authority are the exported state of the generated contentProvider you can do this with the respective parameters of the @Entity annotation. In case you do not want a ContentProvider for your entity you simply set the contentProvider parameter to false.
+
 You have created a database and a table named User within it. This was pretty simple right?
 
 ### Storing data ###
