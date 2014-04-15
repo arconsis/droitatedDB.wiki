@@ -1,7 +1,7 @@
 ### Datarobot for Android ###
 
 * [Setup](Setup)
-* [Setup/Eclipse](Eclipse)
+* [Eclipse](Setup/Eclipse)
 * [Tutorial](Tutorial)
 * [Download](Download)
 * [Roadmap](Roadmap)
