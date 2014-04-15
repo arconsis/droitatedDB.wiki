@@ -7,6 +7,4 @@
 
 ### Get involved ###
 * [E-Mail](mailto:datarobot@arconsis.com)
-* [Found an issue?](https://github.com/arconsis/datarobot/issue)
-
-
+* [Found an issue?](https://github.com/arconsis/datarobot/issues)
