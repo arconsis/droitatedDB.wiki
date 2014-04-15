@@ -9,6 +9,6 @@
  * fall back to Android default API is always possible
 
 
-[Setup](Setting up Datarobot for Android in your IDE)
-
-[Tutorial](Lets get started - define the entities)
+## Get started ##
+[Setting up Datarobot for Android in your IDE](Setup)
+[Lets get started - define the entities](Tutorial)
