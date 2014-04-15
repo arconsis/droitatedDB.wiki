@@ -1,4 +1,4 @@
-# Datarobot for Android #
+### Datarobot for Android ###
 
 * [Setup](Setup)
 * [Tutorial](Tutorial)
