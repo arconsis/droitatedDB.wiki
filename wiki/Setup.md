@@ -2,5 +2,8 @@ For annotation processing and code generation there is some setup required. For 
 
 The setup for the different environments is described in in the following sub pages.
 
-[Eclipse](EclipseSetup)
+* [Eclipse](Setting-up-Eclipse)
+* [IntelliJ IDEA](Setting-up-IntelliJ)
+* [Maven](Setting-up-Maven)
+* [Android Studio](Setting-up-AndroidStudio)
 
