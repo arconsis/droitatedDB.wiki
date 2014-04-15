@@ -2,3 +2,5 @@ For annotation processing and code generation there is some setup required. For 
 
 The setup for the different environments is described in in the following sub pages.
 
+[Setup/Eclipse](Eclipse)
+
