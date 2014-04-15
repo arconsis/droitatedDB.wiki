@@ -1,5 +1,5 @@
 ### Datarobot for Android ###
 
-* [Setup](Setup)
+* [Setup](wiki/Setup)
 * [Tutorial](Tutorial)
 * [Roadmap](Roadmap)
