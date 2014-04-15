@@ -65,4 +65,6 @@ userService.close();
 
 With this simple snippet you can load all users previously saved as User objects from the database. 
 After storing and loading data to and from the database you may want to update entities. This also be easily done using the save method on the EntityService. It will, according to the primary key, determine whether to insert or update the entity.
-This are the basic steps to start developing with Datarobot for Android. Have fun exploring the API and create Apps backed by a database more easily.
+This are the basic steps to start developing with Datarobot for Android. 
+
+**Have fun exploring the API and create Apps backed by a database more easily.**
