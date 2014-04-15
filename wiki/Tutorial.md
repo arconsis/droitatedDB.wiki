@@ -1,11 +1,11 @@
 This tutorial will explain the initial steps to begin developing with Datarobot for Android.
 Before starting with it you should setup you IDE. The setup of the common IDEs is explained [here](Setup).
 
-### Start developing ###
+### Create a database ###
 You have enabled your project to use the benefits of Datarobot for Android, now let's start developing.
 Creating a database
 
-First of all you create a simple class, the name of the class is not important so you can choose a name you like. The class will be used do some basic configurations. For this tutorial let's use the name PersistenceConfig. After you created the class annotate it with @Persistence. Enter the dbVersion 1, this is the version attribute that you normally would specifiy within your SQLiteDatabaseHelper. Optionally you can enter a name for the database file. If you don't provide one storage.db will be used as default.
+First of all you create a simple class, the name of the class is not important so you can choose a name you like. The class will be used do some basic configurations. For this tutorial let's use the name PersistenceConfig. After you created the class annotate it with @Persistence. Enter the dbVersion 1, this is the version attribute that you normally would specify within your SQLiteDatabaseHelper. Optionally you can enter a name for the database file. If you don't provide one storage.db will be used as default.
 
 It is recommended to also annotate PersistenceConfig with @Update and let it implement the interface DbUpdate. This provides you with the possibility to update your database when incrementing the version. 
 
