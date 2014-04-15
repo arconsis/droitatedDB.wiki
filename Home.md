@@ -7,8 +7,8 @@ With an annotation based approach you are able to get a database up and running 
 ## Features ##
  * [Annotation based implementation](Annotations)
  * No hard coded Strings anywhere
- * Code generation for the most annoying parts to code 
- * Compile time protection when renaming of fields or tables
+ * Code generation for the ceremonial tasks
+ * Compile time protection when renaming fields or tables
  * Fall back to Android default API is always possible
 
 
