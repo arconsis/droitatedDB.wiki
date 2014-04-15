@@ -9,6 +9,17 @@ First of all you create a simple class, the name of the class is not important s
 
 It is recommended to also annotate PersistenceConfig with @Update and let it implement the interface DbUpdate. This provides you with the possibility to update your database when incrementing the version. 
 
+```Java
+@Update
+@Persistence(dbName = "my_database.db", dbVersion = 1)
+public class PersistenceConfig implements DbUpdate {
+	@Override
+	public void onUpdate(final SQLiteDatabase db, final int oldVersion, final int newVersion) {
+		// here you can put your update code, when changing the database version
+	}
+}
+```
+
 With the basic configuration done you probably want to create your first entity. Entities are simple POJOs annotated with the @Entity annotation. Create a new class and name it User. Annotate the class with the annotation @Entity. Every @Entity needs a primary key so create a field _id of type Integer and annotate it with @PrimaryKey, @AutoIncrement and @Column. The @Column annotation marks this field to be mapped to a column with in the database, the @AutoIncrement annotation is optional and allows the primary key to be increment automatically when being saved. The @PrimaryKey annotation sets this column to be the primary key. The resulting class should look like the following snippet
 
 After adding the primary key, add some more columns. For example a field of type String called name annotated with @Column. With this class Datarobot will generate the table user with two columns _id and name. 
