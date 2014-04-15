@@ -8,3 +8,7 @@
 * [Tutorial](Tutorial)
 * [Download](Download)
 * [Roadmap](Roadmap)
+
+### Get involved ###
+* [E-Mail](mailto:datarobot@arconsis.com)
+* [Found an issue?](https://github.com/arconsis/datarobot/issues)
