@@ -45,3 +45,16 @@ public class User {
    ...
 }
 ````
+
+Using the entity to store and retrieve data
+```Java
+EntityService userService = new EntityService(this, User.class);
+userService.save(new User("user #1"));
+userService.close();
+```
+
+```Java
+EntityService userService = new EntityService(this, User.class);
+List<User> allUsers = userService.get();
+userService.close();
+```
