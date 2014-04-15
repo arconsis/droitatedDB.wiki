@@ -48,7 +48,8 @@ public class User {
 
 Using the entity to store and retrieve data
 ```Java
-User newUser = new User("user #1");
+User newUser = new User();
+newUser.setName("user #1")
 
 EntityService userService = new EntityService(this, User.class);
 userService.save(newUser);
