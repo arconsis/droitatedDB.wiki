@@ -2,6 +2,9 @@
 
 * [Setup](Setup)
    * [Eclipse](Setting-up-Eclipse)
+   * [IntelliJ IDEA](Setting-up-IntelliJ)
+   * [Maven](Setting-up-Maven)
+   * [Android Studio](Setting-up-Android-Studio)
 * [Tutorial](Tutorial)
 * [Download](Download)
 * [Roadmap](Roadmap)
