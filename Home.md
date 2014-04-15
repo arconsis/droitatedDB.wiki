@@ -3,7 +3,21 @@ Datarobot for Android is a lightweight framework, which frees you from the burde
 
 With an annotation based approach you are able to get a database up and running in no time. Simple annotate your data classes and let Datarobot do the work.
 
-### Example ###
+
+## Features ##
+ * [Annotation based implementation](Annotations)
+ * No hard coded Strings anywhere
+ * Code generation for the most annoying parts to code 
+ * Compile time protection when renaming of fields or tables
+ * Fall back to Android default API is always possible
+
+
+## Get started ##
+[Setting up Datarobot for Android in your IDE](Setup)
+
+[First contact](Tutorial)
+
+## Example ##
 
 The Datarobot configuration
 ```Java
@@ -31,16 +45,3 @@ public class User {
    ...
 }
 ````
-
-## Features ##
- * [Annotation based implementation](Annotations)
- * No hard coded Strings anywhere
- * Code generation for the most annoying parts to code 
- * Compile time protection when renaming of fields or tables
- * Fall back to Android default API is always possible
-
-
-## Get started ##
-[Setting up Datarobot for Android in your IDE](Setup)
-
-[First contact](Tutorial)
