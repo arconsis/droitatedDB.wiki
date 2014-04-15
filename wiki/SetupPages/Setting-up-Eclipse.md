@@ -1,5 +1,3 @@
-#  Setting up Eclipse
-
 Create a standard Android project within Eclipse. After the project is created download the jars for the Datarobot API and the Datarobot processor from the Download section.
 
 Now you should create a new directory within your project, that will contains the Datarobot processor jar, as compile time library. Copy the jar into the newly created directory. The Datarobot API jar has to be placed into the libs directory, because it is needed during runtime.
