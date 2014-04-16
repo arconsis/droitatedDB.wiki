@@ -6,6 +6,7 @@
    * [Maven](Setting-up-Maven)
    * [Android Studio](Setting-up-Android-Studio)
 * [Tutorial](Tutorial)
+* [The annotations](Annotations)
 * [Download](Download)
 * [Roadmap](Roadmap)
 
