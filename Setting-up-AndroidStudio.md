@@ -42,3 +42,5 @@ dependencies {
   ... more dependencies
 }
  ```
+
+You should find your generated sources in _/app/build/source/apt/debug/your/package/generated/_.
