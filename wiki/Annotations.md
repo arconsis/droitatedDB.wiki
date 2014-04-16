@@ -1,6 +1,6 @@
-Here are the annotations you can use within your project for easier database access
+Here are the annotations you can use within your project for easier database access:
 
-* **@Persistence**: The @Persistence annotation is the basic configuration. Providing information about the current database version and its name to the framework. A single class has to be annotated with it in the project.
+* **@Persistence**: The @Persistence annotation is the basic configuration. Providing information about the current database version and its name to the framework. A single class has to be annotated with it in the project. Without the @Persistence annotation there will be no code generation.
 
 * **@Update**: Declares a class to be the update hook when you change the database version. The annotated class also has to implement the _com.arconsis.android.datarobot.hooks.DbUpdate_ interface. The update hook is a good place for the @Persistence annotation as well.
 
