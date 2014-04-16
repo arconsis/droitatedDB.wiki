@@ -9,7 +9,7 @@
 
 Here are some short code samples, so you can get an impression of how to use Datarobot for Android. If you want a more detailed explanation check out the [Tutorial](Tutorial).
 
-The Datarobot configuration
+**The Datarobot configuration**
 ```Java
 @Update
 @Persistence(dbName = "my_database.db", dbVersion = 1)
@@ -21,7 +21,7 @@ public class PersistenceConfig implements DbUpdate {
 }
 ```
 
-A simple entity
+**A simple entity**
 ```Java
 @Entity
 public class User {
@@ -36,7 +36,7 @@ public class User {
 }
 ````
 
-Using the entity to store and retrieve data
+**Using the entity to store and retrieve data**
 ```Java
 User newUser = new User();
 newUser.setName("user #1")
