@@ -7,6 +7,8 @@
 
 ## Example ##
 
+Here are some short code samples, so you can get an impression of how to use Datarobot for Android. If you want a more detailed explanation check out the [Tutorial](Tutorial).
+
 The Datarobot configuration
 ```Java
 @Update
