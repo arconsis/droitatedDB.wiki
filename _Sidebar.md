@@ -2,6 +2,7 @@
 
 * [Setup](wiki/Setup)
 * [Tutorial](wiki/Tutorial)
+* [The annotations](wiki/Annotations)
 * [Download](wiki/Download)
 * [Roadmap](wiki/Roadmap)
 
