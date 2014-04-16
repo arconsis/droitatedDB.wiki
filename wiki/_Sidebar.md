@@ -6,8 +6,9 @@
    * [Maven](Setting-up-Maven)
    * [Android Studio](Setting-up-Android-Studio)
 * [Tutorial](Tutorial)
-* [The annotations](Annotations)
 * [Download](Download)
+* [The annotations](Annotations)
+* [JavaDocs](http://arconsis.github.io/datarobot)
 * [Roadmap](Roadmap)
 
 ### Get involved ###
