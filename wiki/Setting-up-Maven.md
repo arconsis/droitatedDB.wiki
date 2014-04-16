@@ -2,7 +2,7 @@ To use the datarobot for Android with Maven you need the following modification 
 
 1. Specify the dependencies to datarobot
 
-```XML
+ ```XML
  <dependencies>
       <dependency>
          <groupId>com.arconsis.android.datarobot</groupId>
@@ -16,11 +16,11 @@ To use the datarobot for Android with Maven you need the following modification 
       </dependency>
       ... more dependencies ...
   <dependencies>
-```
+ ```
 
 2. Configure the annotation processing in the `<builds>` section:
 
-```XML
+ ```XML
     <build>
       <plugins>
          <plugin>
@@ -35,7 +35,8 @@ To use the datarobot for Android with Maven you need the following modification 
                </annotationProcessors>
                <!-- target directory for the generated sources -->
                <generatedSourcesDirectory>src/generated/java</generatedSourcesDirectory>
-               <!-- define the manifest option for the annotation processor with the relative path to the AndroidManifest.xml -->
+               <!-- define the manifest option for the annotation processor with the 
+                    relative path to the AndroidManifest.xml -->
                <compilerArgs>
                   <arg>-Amanifest=your/path/to/AndroidManifest.xml</arg>
                </compilerArgs>
@@ -44,4 +45,4 @@ To use the datarobot for Android with Maven you need the following modification 
          ... more plugins ...
       </plugins>
    </build>
-```
+ ```
