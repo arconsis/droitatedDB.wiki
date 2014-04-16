@@ -2,8 +2,9 @@
 
 * [Setup](wiki/Setup)
 * [Tutorial](wiki/Tutorial)
-* [The annotations](wiki/Annotations)
 * [Download](wiki/Download)
+* [The annotations](wiki/Annotations)
+* [JavaDocs](http://arconsis.github.io/datarobot)
 * [Roadmap](wiki/Roadmap)
 
 ### Get involved ###
