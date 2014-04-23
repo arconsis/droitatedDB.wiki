@@ -4,6 +4,7 @@
 * [Tutorial](wiki/Tutorial)
 * [Download](wiki/Download)
 * [The annotations](wiki/Annotations)
+* [Generated DB Schema](wiki/Generated-DB-Schema)
 * [JavaDocs](http://arconsis.github.io/datarobot)
 * [Roadmap](wiki/Roadmap)
 

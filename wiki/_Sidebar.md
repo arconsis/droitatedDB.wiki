@@ -8,6 +8,7 @@
 * [Tutorial](Tutorial)
 * [Download](Download)
 * [The annotations](Annotations)
+* [Generated DB Schema](Generated-DB-Schema)
 * [JavaDocs](http://arconsis.github.io/datarobot)
 * [Roadmap](Roadmap)
 
