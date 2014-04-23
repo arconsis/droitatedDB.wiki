@@ -3,7 +3,7 @@
 
 [Setting up Datarobot for Android in your IDE](Setup)
 
-[First contact](Tutorial)
+[Tutorial](Tutorial)
 
 ## Example ##
 
