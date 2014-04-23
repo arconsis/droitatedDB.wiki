@@ -3,7 +3,7 @@
 * [Setup](Setup)
    * [Eclipse](Setting-up-Eclipse)
    * [IntelliJ IDEA](Setting-up-IntelliJ)
-   * [Maven](Setting-up-Maven)
+   * [Maven](Adding-Datarobot-to-your-Maven-project)
    * [Android Studio](Setting-up-Android-Studio)
 * [Tutorial](Tutorial)
 * [Download](Download)
