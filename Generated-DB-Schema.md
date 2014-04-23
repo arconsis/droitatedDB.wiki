@@ -62,3 +62,8 @@ public interface DB {
     }
 }
 ```
+With this db schema you can easily reference the column name for e.g the foreign key to the user in the note table 
+```Java
+DB.NoteTable.FK_USER.columnName()
+```
+The generated db schema is also used for datarobot internal processing for faster access to the model information during runtime to avoid unnecessary reflection calls. With future releases there will probably be more information contained in the generated db schema.
