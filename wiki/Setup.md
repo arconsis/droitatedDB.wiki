@@ -5,5 +5,5 @@ The setup for the different environments is described in the following sub pages
 * [Eclipse](Setting-up-Eclipse)
 * [IntelliJ IDEA](Setting-up-IntelliJ)
 * [Maven](Adding-Datarobot-to-your-Maven-project)
-* [Android Studio with Gradle](Setting-up-AndroidStudio)
+* [Android Studio with Gradle](Setting-up-Android-Studio)
 
