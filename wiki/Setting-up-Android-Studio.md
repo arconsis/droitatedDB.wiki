@@ -37,8 +37,8 @@ apt {
 }
 // add the datarobot dependencies
 dependencies {
-  apt 'com.arconsis.datarobot:datarobot.processor:0.1'
-  compile 'com.arconsis.datarobot:datarobot.api:0.1'
+  apt 'com.arconsis:datarobot.processor:0.1'
+  compile 'com.arconsis:datarobot.api:0.1'
   ... more dependencies
 }
  ```
