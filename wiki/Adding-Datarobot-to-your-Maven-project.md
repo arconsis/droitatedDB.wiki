@@ -5,14 +5,14 @@ To use the datarobot for Android with Maven you need the following modification 
  ```XML
 <dependencies>
   <dependency>
-    <groupId>com.arconsis.android.datarobot</groupId>
+    <groupId>com.arconsis</groupId>
     <artifactId>datarobot.api</artifactId>
-    <version>X.X.X</version>
+    <version>0.1</version>
   </dependency>
   <dependency>
-    <groupId>com.arconsis.android.datarobot</groupId>
+    <groupId>com.arconsis</groupId>
     <artifactId>datarobot.processor</artifactId>
-    <version>X.X.X</version>
+    <version>0.1</version>
   </dependency>
   ... more dependencies ...
 <dependencies>
