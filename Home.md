@@ -15,7 +15,7 @@ Here are some short code samples, so you can get an impression of how to use Dat
 @Persistence(dbName = "my_database.db", dbVersion = 1)
 public class PersistenceConfig implements DbUpdate {
     @Override
-    public void onUpdate(final SQLiteDatabase db, final int oldVersion, final int newVersion) {
+    public void onUpdate(SQLiteDatabase db, int oldVersion, int newVersion) {
         // here you can put your update code, when changing the database version
     }
 }
