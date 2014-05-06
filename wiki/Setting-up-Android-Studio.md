@@ -19,7 +19,7 @@ allprojects {
     mavenLocal()// Only if you want to use your local maven repo
   }
 }
- ```
+```
 
 2. Configure the annotation processing in your _app/build.gradle_ file.
 
@@ -32,7 +32,7 @@ android { ... }
 // configuration for the annotation prossecor
 apt {
    arguments {
-     manifest 'your/path/to/manifest/app/src/main/AndroidManifest.xml'
+     manifest variant.processResources.manifestFile
    }
 }
 // add the datarobot dependencies
