@@ -14,7 +14,7 @@ It is recommended to also annotate PersistenceConfig with @Update and let it imp
 @Persistence(dbName = "my_database.db", dbVersion = 1)
 public class PersistenceConfig implements DbUpdate {
 	@Override
-	public void onUpdate(final SQLiteDatabase db, final int oldVersion, final int newVersion) {
+	public void onUpdate(SQLiteDatabase db, int oldVersion, int newVersion) {
 		// here you can put your update code, when changing the database version
 	}
 }
@@ -60,6 +60,8 @@ userService.close();
 ```
 
 This snippet will save a new user into the User table and return its primary key. The primary key will also be set to the given POJO, which has in this case no effect. 
+
+### Reading data ###
 Being able to save data you also want to retrieve it again from the database. You can do it with the generated ContentProvider, any standard mechanism you know by Android or use the EntityService to directly get a entity object.
 
 ```Java
