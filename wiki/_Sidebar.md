@@ -6,6 +6,7 @@
    * [Maven](Adding-Datarobot-to-your-Maven-project)
    * [Android Studio](Setting-up-Android-Studio)
 * [Tutorial](Tutorial)
+   * [Create a database and store data](Create-a-database-and-store-data)
    * [Object Cursor](Object-Cursor)
 * [Download](Download)
 * [The annotations](Annotations)
