@@ -1,5 +1,5 @@
 This tutorial will explain the initial steps to begin developing with Datarobot for Android.
-Before starting with it you should setup you IDE. The setup of the common IDEs is explained [here](Setup).
+Before starting with it you should setup your IDE. The setup of the common IDEs is explained [here](Setup).
 
 
 First Steps with Datarobot: [Create a database and store data](Create-a-database-and-store-data).
