@@ -37,7 +37,7 @@ public class User {
 }
 ```
 
-Clean your project and you will find two classes, DB and UserContentProvider within your configured generated source directory of the Annotation Processing. 
+Clean your project (Rebuild in IDEA and AndroidStudio) and you will find two classes, DB and UserContentProvider within your configured generated source directory of the Annotation Processing. 
 
 The DB class is the database schema containing information about the database like version and name as well as all containing tables and their relationships with each other.
 
