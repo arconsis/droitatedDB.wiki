@@ -1,4 +1,4 @@
-If you have queried data with a ContentResolver from a BaseContentProvider derived ContentProvider, you can convert the flattened data in the cursor to an ObjectCursor containing POJOs. For converting a normal Cursor into an ObjectCursor you can use the CursorUtil class.
+If you have queried data with a ContentResolver from a BaseContentProvider derived ContentProvider, you can convert the flattened data in the cursor to an [ObjectCursor](http://arconsis.github.io/datarobot/com/arconsis/android/datarobot/cursor/ObjectCursor.html) containing POJOs. For converting a normal Cursor into an ObjectCursor you can use the CursorUtil class.
 
 ### GetAll ##
 
@@ -14,3 +14,22 @@ Collection<Album> albums = objects.getAll();
 cursor.close();
 return albums;
 ```
+
+### GetCurrent ###
+With the move Methods we can manually move the ObjectCurser to a specific position.
+When we are in the position we want, we can get the current Object with the getCurrent Method.
+
+Like in this example, we want the second-last Object. So we are moving the Cursor to the right position and get the Object at this position:
+
+```Java
+Cursor cursor = context.getContentResolver().query(BaseContentProvider.uri(DB.AlbumTable.TABLE_NAME), null, DB.AlbumTable.FK_ARTIST + "=?", new String[]{artists[0].getKey().toString()}, null);
+ObjectCursor<Album> objects = CursorUtil.getObjectCursor(cursor);
+objects.moveToLast();
+objects.moveToPrevious();
+Album album = objects.getCurrent();
+cursor.close();
+return album;
+```  
+   
+   
+**Explore the [JavaDoc](http://arconsis.github.io/datarobot) for all available Methods!**
