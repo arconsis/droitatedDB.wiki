@@ -10,7 +10,7 @@ private Artist artist;
 }
 ```
 
-When we have one Album and we also want to have the Artist Object, we are using the ResolveAssociations from the EntityService:
+If we have a reference to one Album and we also want to have the related Artist, we are using the resolveAssociations from the EntityService:
 ```Java
 public Artist getArtistFromAlbum(Album album) {
 EntityService<Album> entityService = new EntityService<Album>(context, Album.class);
