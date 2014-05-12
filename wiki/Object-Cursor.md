@@ -32,4 +32,4 @@ return album;
 ```  
    
    
-**Explore the [JavaDoc](http://arconsis.github.io/datarobot) for all available Methods!**
+**Explore the [JavaDoc](http://arconsis.github.io/datarobot) for all available methods!**
