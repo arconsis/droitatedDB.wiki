@@ -16,10 +16,10 @@ return albums;
 ```
 
 ### GetCurrent ###
-With the move Methods we can manually move the ObjectCurser to a specific position.
-When we are in the position we want, we can get the current Object with the getCurrent Method.
+The ObjectCursor is providing all the normal move methods of an Android Cursor. This allows you to position the cursor just like you normally would.
+If you are in the position you want, you can get the current values as current object using the getCurrent method.
 
-Like in this example, we want the second-last Object. So we are moving the Cursor to the right position and get the Object at this position:
+For example you want the second-last object. You move the Cursor to the correct position and get the object at this position:
 
 ```Java
 Cursor cursor = context.getContentResolver().query(BaseContentProvider.uri(DB.AlbumTable.TABLE_NAME), null, DB.AlbumTable.FK_ARTIST + "=?", new String[]{artists[0].getKey().toString()}, null);
