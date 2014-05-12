@@ -31,4 +31,4 @@ return album.getArtist().getPerson();
 }
 ```
 
-**Note: We we actually don't support bidirectional association! But it's on our [Roadmap](Roadmap).**
+**Note: We actually don't support bidirectional association, yet. But it's on our [Roadmap](Roadmap).**
