@@ -6,6 +6,6 @@ First Steps with Datarobot: [Create a database and store data](Create-a-database
 
 Using the Object Cursor: [ObjectCursor](Object-Cursor).
 
-Resolve Associations: [ResolveAssociations](Resolve-Associations)
+Resolve Associations: [ResolveAssociations](Resolve-Associations).
 
 **Have fun exploring the API and create Apps backed by a database more easily.**
