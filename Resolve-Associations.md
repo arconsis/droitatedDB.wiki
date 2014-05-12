@@ -1,0 +1,34 @@
+In this section we describe how to resolve an association with the EntityService.
+
+Like in the ObjectCurser example we have again two Entities: Artist and Album. In an Album is a Relationship with one Artist:
+```Java
+public class Album {
+//...
+@Relationship
+private Artist artist;
+//...
+}
+```
+
+When we have one Album and we also want to have the Artist Object, we are using the ResolveAssociations from the EntityService:
+```Java
+public Artist getArtistFromAlbum(Album album) {
+EntityService<Album> entityService = new EntityService<Album>(context, Album.class);
+entityService.resolveAssociations(album);
+entityService.close();
+return album.getArtist();
+}
+```
+
+If we would have also a Relationship in the Artist Object, for example an Object Person. There is a resolveAssociations Method with two Parameters, the first for the Object the second for the maxDepth:
+
+```Java
+public Person getArtistFromAlbum(Album album) {
+EntityService<Album> entityService = new EntityService<Album>(context, Album.class);
+entityService.resolveAssociations(album, 2);
+entityService.close();
+return album.getArtist().getPerson();
+}
+```
+
+**Note: We we actually don't support bidirectional association!**
