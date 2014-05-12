@@ -1,6 +1,6 @@
 In this section we describe how to resolve an association with the EntityService.
 
-Like in the ObjectCurser example we have again two Entities: Artist and Album. In an Album is a Relationship with one Artist:
+Building onto the ObjectCurser example we have two @Entities: Artist and Album. In an Album is a @Relationship with one Artist:
 ```Java
 public class Album {
 //...
