@@ -19,13 +19,14 @@ entityService.close();
 return album.getArtist();
 }
 ```
-
-If we would have also a Relationship in the Artist Object, for example an Object Person. There is a resolveAssociations Method with two Parameters, the first for the Object the second for the maxDepth:
+The snippet above resolves all objects linked in the given object graph. If your object graph is big this operation can become expensive.
+In this case we provide a second resolveAssociations method, which allows you to control the maximum depth to which the object graph should be resolved.
+For example you only want to resolve the the direct relations from the given object you can provide a depth of 0 to the resolveAssocations method:
 
 ```Java
 public Person getArtistFromAlbum(Album album) {
 EntityService<Album> entityService = new EntityService<Album>(context, Album.class);
-entityService.resolveAssociations(album, 2);
+entityService.resolveAssociations(album, 0);
 entityService.close();
 return album.getArtist().getPerson();
 }
