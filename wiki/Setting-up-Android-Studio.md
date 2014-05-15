@@ -32,7 +32,7 @@ android { ... }
 // configuration for the annotation prossecor
 apt {
    arguments {
-     manifest variant.processResources.manifestFile
+     manifest '/path/to/AndroidManifest.xml'
    }
 }
 // add the datarobot dependencies
