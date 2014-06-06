@@ -7,6 +7,7 @@
 
 ## News ##
 **06.06.2014 - Released Version 0.1.1 of the Datarobot API**
+
 The release contains some bugfixes with relationships and also removes the necessity to call the close method on the EntityService. Therefore a ConnectedEntityService is introduced, which keeps a longer connection to the database if needed.
 
 ## Example ##
