@@ -48,11 +48,9 @@ newUser.setName("user #1")
 
 EntityService userService = new EntityService(this, User.class);
 userService.save(newUser);
-userService.close();
 ```
 
 ```Java
 EntityService userService = new EntityService(this, User.class);
 List<User> allUsers = userService.get();
-userService.close();
 ```
