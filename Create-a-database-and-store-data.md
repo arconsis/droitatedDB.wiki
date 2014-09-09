@@ -1,4 +1,3 @@
-### Create a database ###
 You have enabled your project to use the benefits of Datarobot for Android, now let's start developing.
 
 ### Creating a database ###
