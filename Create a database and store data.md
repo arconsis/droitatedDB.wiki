@@ -2,9 +2,9 @@ You have enabled your project to use the benefits of Datarobot for Android, now 
 
 ### Creating a database ###
 
-First of all you create a simple class, the name of the class is not important so you can choose a name you like. The class will be used do some basic configurations. For this tutorial let's use the name PersistenceConfig. After you created the class annotate it with @Persistence. Enter the dbVersion 1, this is the version attribute that you normally would specify within your SQLiteDatabaseHelper. Optionally you can enter a name for the database file. If you don't provide one storage.db will be used as default.
+First of all you create a simple class, the name of the class is not important so you can choose a name you like. The class will be used do some basic configurations. For this tutorial let's use the name PersistenceConfig. After you created the class annotate it with _@Persistence_. Enter the dbVersion 1, this is the version attribute that you normally would specify within your _SQLiteDatabaseHelper_. Optionally you can enter a name for the database file. If you don't provide one storage.db will be used as default.
 
-It is recommended to also annotate PersistenceConfig with @Update and let it implement the interface DbUpdate. This provides you with the possibility to update your database when incrementing the version. 
+It is recommended to also annotate _PersistenceConfig_ with _@Update_ and let it implement the interface _DbUpdate_. This provides you with the possibility to update your database when incrementing the version. 
 
 ```Java
 @Update
@@ -17,9 +17,9 @@ public class PersistenceConfig implements DbUpdate {
 }
 ```
 
-With the basic configuration done you probably want to create your first entity. Entities are simple POJOs annotated with the @Entity annotation. Create a new class and name it User. Annotate the class with the annotation @Entity. Every @Entity needs a primary key so create a field _id of type Integer and annotate it with @PrimaryKey, @AutoIncrement and @Column. The @Column annotation marks this field to be mapped to a column with in the database, the @AutoIncrement annotation is optional and allows the primary key to be increment automatically when being saved. The @PrimaryKey annotation sets this column to be the primary key. **Note:** A @PrimaryKey has to be either of type Integer or of type Long. To be able to use the @Entity with the EntityService the created class has to have a no-args constructor.
+With the basic configuration done you probably want to create your first entity. Entities are simple POJOs annotated with the _@Entity_ annotation. Create a new class and name it User. Annotate the class with the annotation _@Entity_. Every _@Entity_ needs a primary key so create a field _id of type Integer and annotate it with _@PrimaryKey, @AutoIncrement_ and _@Column_. The _@Column_ annotation marks this field to be mapped to a column with in the database, the _@AutoIncrement_ annotation is optional and allows the primary key to be increment automatically when being saved. The _@PrimaryKey_ annotation sets this column to be the primary key. **Note:** A _@PrimaryKey_ has to be either of type _Integer_ or of type _Long_. To be able to use the _@Entity_ with the _EntityService_ the created class has to have a no-args constructor.
 
-After adding the primary key, add some more columns. For example a field of type String called name annotated with @Column. With this class Datarobot will generate the table user with two columns _id and name. 
+After adding the primary key, add some more columns. For example a field of type String called name annotated with _@Column_. With this class Datarobot will generate the table user with two columns _id and name. 
 
 The resulting entity should look similar to the following snippet.
 
