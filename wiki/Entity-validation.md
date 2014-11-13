@@ -1,5 +1,3 @@
-# Entity validation
-
 The release 0.1.3 of Datarobot contains entity validation. With this feature it is possible to annotate your @Columns within @Entities with a validator. 
 The validators on columns will be executed when trying to save a @Entity to the database using the **EntityService**. In case you don't want to use this feature you can opt-out with the corresponding constructor argument of the EntityService.
 
