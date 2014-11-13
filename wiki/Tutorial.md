@@ -8,4 +8,6 @@ Using the Object Cursor: [ObjectCursor](Object-Cursor).
 
 Resolve Associations: [ResolveAssociations](Resolve-Associations).
 
+Entity validation: [Using and creating entity validators](Entity-validation)
+
 **Have fun exploring the API and create Apps backed by a database more easily.**

@@ -9,6 +9,7 @@
    * [First Steps](Create-a-database-and-store-data)
    * [Object Cursor](Object-Cursor)
    * [Resolve Associations](Resolve-Associations)
+   * [Entity validation](Entity-validation)
 * [Download](Download)
 * [The annotations](Annotations)
 * [Generated DB Schema](Generated-DB-Schema)
