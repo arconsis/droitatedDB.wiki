@@ -6,6 +6,26 @@
 [Tutorial](Tutorial)
 
 ## News ##
+
+**14.11.2014 - Released Version 0.1.3 of Datarobot**
+
+This release contains a new feature for validating @Entities before storing them into the database. You can annotate your columns within an entity to perform data validation. A tutorial how it is being used can be found [here](Entity-validation).
+
+```JAVA
+@Entity
+public class ValidatingEntity {
+    ...
+    @Column
+    @NotNull
+    @Min(4)
+    @Max(25)
+    private Integer foo;
+    ...
+}
+```
+
+Besides the new feature bugfixes are included as well.
+
 **06.06.2014 - Released Version 0.1.1 of the Datarobot API**
 
 The release contains some bugfixes with relationships and also removes the necessity to call the close method on the EntityService. Therefore a ConnectedEntityService is introduced, which keeps a longer connection to the database if needed.
