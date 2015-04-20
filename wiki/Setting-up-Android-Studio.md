@@ -9,7 +9,7 @@ buildscript {
     mavenLocal()// Only if you want to use your local maven repo
   }
   dependencies {
-    classpath 'com.android.tools.build:gradle:0.8.+'
+    classpath 'com.android.tools.build:gradle:1.1.0'
     classpath 'com.neenbedankt.gradle.plugins:android-apt:1.2+'
   }
 }
