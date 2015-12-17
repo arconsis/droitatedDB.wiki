@@ -1,7 +1,7 @@
 ## Get started ##
 [Downloading the needed artifacts](Download)
 
-[Setting up Datarobot for Android in your IDE](Setup)
+[Setting up droitatedDB in your IDE](Setup)
 
 [Tutorial](Tutorial)
 

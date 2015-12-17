@@ -3,7 +3,7 @@
 * [Setup](Setup)
    * [Eclipse](Setting-up-Eclipse)
    * [IntelliJ IDEA](Setting-up-IntelliJ)
-   * [Maven](Adding-Datarobot-to-your-Maven-project)
+   * [Maven](Adding-droitatedDB-to-your-Maven-project)
    * [Android Studio](Setting-up-Android-Studio)
 * [Tutorial](Tutorial)
    * [First Steps](Create-a-database-and-store-data)
@@ -17,5 +17,5 @@
 * [Roadmap](Roadmap)
 
 ### Get involved ###
-* [E-Mail](mailto:datarobot@arconsis.com)
-* [Found an issue?](https://github.com/arconsis/datarobot/issues)
+* [E-Mail](mailto:droitatedDB@arconsis.com)
+* [Found an issue?](https://github.com/arconsis/droitatedDB/issues)
