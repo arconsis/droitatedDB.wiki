@@ -1,8 +1,8 @@
-This tutorial will explain the initial steps to begin developing with Datarobot for Android.
+This tutorial will explain the initial steps to begin developing with droitatedDB.
 Before starting you should setup your IDE. The setup of the common IDEs is explained [here](Setup).
 
 
-First Steps with Datarobot: [Create a database and store data](Create-a-database-and-store-data).
+First Steps with droitatedDB: [Create a database and store data](Create-a-database-and-store-data).
 
 Using the Object Cursor: [ObjectCursor](Object-Cursor).
 
