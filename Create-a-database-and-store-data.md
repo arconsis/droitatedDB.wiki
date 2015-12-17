@@ -1,4 +1,4 @@
-You have enabled your project to use the benefits of Datarobot for Android, now let's start developing.
+You have enabled your project to use the benefits of droitatedDB, now let's start developing.
 
 ### Creating a database ###
 
@@ -19,7 +19,7 @@ public class PersistenceConfig implements DbUpdate {
 
 With the basic configuration done you probably want to create your first entity. Entities are simple POJOs annotated with the _@Entity_ annotation. Create a new class and name it User. Annotate the class with the annotation _@Entity_. Every _@Entity_ needs a primary key so create a field _id of type Integer and annotate it with _@PrimaryKey, @AutoIncrement_ and _@Column_. The _@Column_ annotation marks this field to be mapped to a column with in the database, the _@AutoIncrement_ annotation is optional and allows the primary key to be increment automatically when being saved. The _@PrimaryKey_ annotation sets this column to be the primary key. **Note:** A _@PrimaryKey_ has to be either of type _Integer_ or of type _Long_. To be able to use the _@Entity_ with the _EntityService_ the created class has to have a no-args constructor.
 
-After adding the primary key, add some more columns. For example a field of type String called name annotated with _@Column_. With this class Datarobot will generate the table user with two columns _id and name. 
+After adding the primary key, add some more columns. For example a field of type String called name annotated with _@Column_. With this class droitatedDB will generate the table user with two columns _id and name. 
 
 The resulting entity should look similar to the following snippet.
 
@@ -69,4 +69,4 @@ userService.close();
 
 With this simple snippet you can load all users previously saved as User objects from the database. 
 After storing and loading data to and from the database you may want to update entities. This also be easily done using the save method on the EntityService. It will, according to the primary key, determine whether to insert or update the entity.
-This are the basic steps to start developing with Datarobot for Android. 
+This are the basic steps to start developing with droitatedDB. 
