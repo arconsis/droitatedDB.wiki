@@ -1,4 +1,4 @@
-Things coming up to be integrated into Datarobot for Android.
+Things coming up to be integrated into droitatedDB.
 
 
 * **Named associations**: Allow names for associations between tables as precondition for true bidiractional associations
