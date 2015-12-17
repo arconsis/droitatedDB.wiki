@@ -1,4 +1,4 @@
-If you have queried data with a ContentResolver from a BaseContentProvider derived ContentProvider, you can convert the flattened data in the cursor to an [ObjectCursor](http://arconsis.github.io/datarobot/com/arconsis/android/datarobot/cursor/ObjectCursor.html) containing POJOs. For converting a normal Cursor into an ObjectCursor you can use the CursorUtil class.
+If you have queried data with a ContentResolver from a BaseContentProvider derived ContentProvider, you can convert the flattened data in the cursor to an [ObjectCursor](http://arconsis.github.io/datarobot/org/droitatedDB/cursor/ObjectCursor.html) containing POJOs. For converting a normal Cursor into an ObjectCursor you can use the CursorUtil class.
 
 ### GetAll ##
 
