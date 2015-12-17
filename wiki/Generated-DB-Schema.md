@@ -1,4 +1,4 @@
-With datarobot set up correctly there will be a generated db schema available which allows to reference the tables and columns from the java code. This allows you to reference them without any hard coded Strings which could easily break during a refactoring. 
+With droitatedDB set up correctly there will be a generated db schema available which allows to reference the tables and columns from the java code. This allows you to reference them without any hard coded Strings which could easily break during a refactoring. 
 
 As an example this is the genrated db schema from our Notes example:
 ```Java
@@ -66,4 +66,4 @@ With this db schema you can easily reference the column name for e.g the foreign
 ```Java
 DB.NoteTable.FK_USER.columnName()
 ```
-The generated db schema is also used for datarobot internal processing for faster access to the model information during runtime to avoid unnecessary reflection calls. With future releases there will probably be more information contained in the generated db schema.
+The generated db schema is also used for droitatedDB internal processing for faster access to the model information during runtime to avoid unnecessary reflection calls. With future releases there will probably be more information contained in the generated db schema.
