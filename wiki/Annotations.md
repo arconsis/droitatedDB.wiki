@@ -14,5 +14,5 @@ Here are the annotations you can use within your project for easier database acc
 
 * **@Relationship**: If you need associations between @Entity classes you can annotate an entity field with @Relationship. This will link two entities together and generate the necessary information into the database.The annotation is allowed on simple entity fields generating a _*:1_ association or on Collection fields generation a _*:n_ association.
 
-More detailed information are provided in the [JavaDocs](http://arconsis.github.io/datarobot).
+More detailed information are provided in the [JavaDocs](http://arconsis.github.io/droitatedDB).
  
