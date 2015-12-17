@@ -1,4 +1,4 @@
-### droitated DB ###
+### droitatedDB ###
 
 * [Setup](wiki/Setup)
 * [Tutorial](wiki/Tutorial)

@@ -1,4 +1,4 @@
-### Datarobot for Android ###
+### droitatedDB ###
 
 * [Setup](Setup)
    * [Eclipse](Setting-up-Eclipse)
