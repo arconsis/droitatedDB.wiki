@@ -13,7 +13,7 @@
 * [Download](Download)
 * [The annotations](Annotations)
 * [Generated DB Schema](Generated-DB-Schema)
-* [JavaDocs](http://arconsis.github.io/datarobot)
+* [JavaDocs](http://arconsis.github.io/droitatedDB)
 * [Roadmap](Roadmap)
 
 ### Get involved ###
