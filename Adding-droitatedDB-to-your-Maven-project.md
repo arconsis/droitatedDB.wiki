@@ -1,18 +1,18 @@
-To use the datarobot for Android with Maven you need the following modification in your _pom.xml_
+To use the droitatedDB for Android with Maven you need the following modification in your _pom.xml_
 
-1. Specify the dependencies to datarobot
+1. Specify the dependencies to droitatedDB
 
  ```XML
 <dependencies>
   <dependency>
-    <groupId>com.arconsis</groupId>
-    <artifactId>datarobot.api</artifactId>
-    <version>0.1.4</version>
+    <groupId>org.droitatedDB</groupId>
+    <artifactId>api</artifactId>
+    <version>0.1.6</version>
   </dependency>
   <dependency>
-    <groupId>com.arconsis</groupId>
-    <artifactId>datarobot.processor</artifactId>
-    <version>0.1.4</version>
+    <groupId>org.droitatedDB</groupId>
+    <artifactId>processor</artifactId>
+    <version>0.1.6</version>
   </dependency>
   ... more dependencies ...
 <dependencies>
@@ -31,7 +31,7 @@ To use the datarobot for Android with Maven you need the following modification 
         <target>1.6</target>
         <!-- configuration for the annotation processor -->
         <annotationProcessors>
-          <annotationProcessor>com.arconsis.android.datarobot.processor.EntityAnnotationProcessor</annotationProcessor>
+          <annotationProcessor>org.droitatedDB.processor.EntityAnnotationProcessor</annotationProcessor>
         </annotationProcessors>
         <!-- target directory for the generated sources -->
         <generatedSourcesDirectory>src/generated/java</generatedSourcesDirectory>
