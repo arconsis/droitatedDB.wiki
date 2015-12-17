@@ -1,11 +1,11 @@
-The release 0.1.3 of Datarobot contains entity validation. With this feature it is possible to annotate your @Columns within @Entities with a validator. 
+The release 0.1.3 of droitatedDB contains entity validation. With this feature it is possible to annotate your @Columns within @Entities with a validator. 
 The validators on columns will be executed when trying to save a @Entity to the database using the **EntityService**. In case you don't want to use this feature you can opt-out with the corresponding constructor argument of the EntityService.
 
 It is also possible to execute the validators within an @Entity, without saving it to the database. Just create an instance of **DatabaseValidator** and call validate.
 
 ## Using validators
 
-You can use the build in validators by annotating your columns within your @Entity. To see what validators a available out of the box the the package _com.arconsis.android.datarobot.validation_ in the JavaDoc.
+You can use the build in validators by annotating your columns within your @Entity. To see what validators a available out of the box the the package _org.droitatedDB.validation_ in the JavaDoc.
 
 As an example a simple @Entity is created and the column foo will be annotated with @Min, @Max and @NotNull. This validators will check if the value of the column is greater or equal to 4 (@Min(5)), the column is less or equal to 25 (@Max(25)) and make sure the value is not null as well.
 
@@ -90,7 +90,7 @@ public @interface Length {
 }
 ```
 
-The class executing the validation rule, in this case LengthValidator, has to implement **com.arconsis.android.datarobot.validation.CustomValidator** and have a no-args constructor.
+The class executing the validation rule, in this case LengthValidator, has to implement **org.droitatedDB.validation.CustomValidator** and have a no-args constructor.
 The first type parameter of CustomValidator is the validator annotation. In our example this is Length. The second type parameter specifies the class for which the validator can be used. Here the Length validator can be used for String. All derivatives of the specified class are allowed as well.
 
 ```JAVA
@@ -127,5 +127,5 @@ As you can see in the following example, the validators are listed within the At
 
 
 ```JAVA
-public static final IntegerAttribute FOO = new IntegerAttribute("foo", java.lang.Integer.class, 1, new ColumnValidator(com.arconsis.android.datarobot.validation.Min.class, com.arconsis.android.datarobot.validation.MinValidator.class, "value", 4), new ColumnValidator(com.arconsis.android.datarobot.validation.Max.class, com.arconsis.android.datarobot.validation.MaxValidator.class, "value", 25), new ColumnValidator(com.arconsis.android.datarobot.validation.NotNull.class, com.arconsis.android.datarobot.validation.NotNullValidator.class));
+public static final IntegerAttribute FOO = new IntegerAttribute("foo", java.lang.Integer.class, 1, new ColumnValidator(org.droitatedDB.validation.Min.class, org.droitatedDB.validation.MinValidator.class, "value", 4), new ColumnValidator(org.droitatedDB.validation.Max.class, org.droitatedDB.validation.MaxValidator.class, "value", 25), new ColumnValidator(org.droitatedDB.validation.NotNull.class, org.droitatedDB.validation.NotNullValidator.class));
 ```
