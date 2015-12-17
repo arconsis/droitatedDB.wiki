@@ -32,9 +32,9 @@ The release contains some bugfixes with relationships and also removes the neces
 
 ## Example ##
 
-Here are some short code samples, so you can get an impression of how to use Datarobot for Android. If you want a more detailed explanation check out the [Tutorial](Tutorial).
+Here are some short code samples, so you can get an impression of how to use droitatedDB. If you want a more detailed explanation check out the [Tutorial](Tutorial).
 
-**The Datarobot configuration**
+**The droitatedDB configuration**
 ```Java
 @Update
 @Persistence(dbName = "my_database.db", dbVersion = 1)
