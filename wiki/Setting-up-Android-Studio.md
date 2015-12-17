@@ -9,8 +9,8 @@ buildscript {
     mavenLocal()// Only if you want to use your local maven repo
   }
   dependencies {
-    classpath 'com.android.tools.build:gradle:1.1.0'
-    classpath 'com.neenbedankt.gradle.plugins:android-apt:1.2+'
+    classpath 'com.android.tools.build:gradle:1.5.0'
+    classpath 'com.neenbedankt.gradle.plugins:android-apt:1.4'
   }
 }
 allprojects {
@@ -29,16 +29,16 @@ apply plugin: 'android'
 apply plugin: 'android-apt' 
 // the normal android section
 android { ... } 
-// configuration for the annotation prossecor
+// configuration for the annotation processor
 apt {
    arguments {
      manifest '/path/to/AndroidManifest.xml'
    }
 }
-// add the datarobot dependencies
+// add the droitatedDB dependencies
 dependencies {
-  apt 'com.arconsis:datarobot.processor:0.1.4'
-  compile 'com.arconsis:datarobot.api:0.1.4'
+  apt 'org.droitatedDB:processor:0.1.6'
+  compile 'org.droitatedDB:api:0.1.6'
   // ... more dependencies
 }
  ```
