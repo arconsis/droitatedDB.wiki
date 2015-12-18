@@ -37,8 +37,8 @@ apt {
 }
 // add the droitatedDB dependencies
 dependencies {
-  apt 'org.droitatedDB:processor:0.1.6'
-  compile 'org.droitatedDB:api:0.1.6'
+  apt 'org.droitateddb:processor:0.1.6'
+  compile 'org.droitateddb:api:0.1.6'
   // ... more dependencies
 }
  ```
