@@ -5,12 +5,12 @@ To use the droitatedDB for Android with Maven you need the following modificatio
  ```XML
 <dependencies>
   <dependency>
-    <groupId>org.droitatedDB</groupId>
+    <groupId>org.droitateddb</groupId>
     <artifactId>api</artifactId>
     <version>0.1.6</version>
   </dependency>
   <dependency>
-    <groupId>org.droitatedDB</groupId>
+    <groupId>org.droitateddb</groupId>
     <artifactId>processor</artifactId>
     <version>0.1.6</version>
   </dependency>
