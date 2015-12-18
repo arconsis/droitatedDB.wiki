@@ -7,6 +7,11 @@
 
 ## News ##
 
+**18.12.2015 - Rename complete**
+
+The renaming of the project is now complete. 
+Please update your dependencies to use droitatedDB from this point forward.
+
 **14.11.2014 - Released Version 0.1.3 of Datarobot**
 
 This release contains a new feature for validating @Entities before storing them into the database. You can annotate your columns within an entity to perform data validation. A tutorial how it is being used can be found [here](Entity-validation).
