@@ -31,7 +31,7 @@ To use the droitatedDB for Android with Maven you need the following modificatio
         <target>1.6</target>
         <!-- configuration for the annotation processor -->
         <annotationProcessors>
-          <annotationProcessor>org.droitatedDB.processor.EntityAnnotationProcessor</annotationProcessor>
+          <annotationProcessor>org.droitateddb.processor.EntityAnnotationProcessor</annotationProcessor>
         </annotationProcessors>
         <!-- target directory for the generated sources -->
         <generatedSourcesDirectory>src/generated/java</generatedSourcesDirectory>
