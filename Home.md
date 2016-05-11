@@ -7,6 +7,10 @@
 
 ## News ##
 
+**24.03.2016 - Support for different application ids**
+
+droitatedDB now support apps with different aplication ids in different flavours.
+
 **18.12.2015 - Rename complete**
 
 The renaming of the project is now complete. 
