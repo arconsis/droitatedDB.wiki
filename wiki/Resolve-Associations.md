@@ -2,6 +2,7 @@ In this section we describe how to resolve an association with the EntityService
 
 Building onto the ObjectCurser example we have two @Entities: Artist and Album. In an Album is a @Relationship with one Artist:
 ```Java
+@Entity
 public class Album {
 //...
 @Relationship
@@ -15,7 +16,6 @@ If we have a reference to one Album and we also want to have the related Artist,
 public Artist getArtistFromAlbum(Album album) {
 EntityService<Album> entityService = new EntityService<Album>(context, Album.class);
 entityService.resolveAssociations(album);
-entityService.close();
 return album.getArtist();
 }
 ```
@@ -27,7 +27,6 @@ For example if you only want to resolve the directly related objects from the gi
 public Person getArtistFromAlbum(Album album) {
 EntityService<Album> entityService = new EntityService<Album>(context, Album.class);
 entityService.resolveAssociations(album, 2);
-entityService.close();
 return album.getArtist().getPerson();
 }
 ```
