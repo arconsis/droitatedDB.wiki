@@ -33,7 +33,14 @@ public class User {
    @Column
    private String name;
 
-   ...
+   public User() {
+      //droitatedDB needs an empty constructor
+   }
+   
+   public User(String name) {
+      this.name = name;
+   }
+   //..
 }
 ```
 
@@ -51,7 +58,7 @@ For easy storing and loading entities in the database a service called EntitySer
 After this you can create a simple instance of the User class, give it some data and hand it to the EntityServices' save method for storing. 
 
 ```Java
-EntityService userService = new EntityService(this, User.class);
+EntityService userService = new EntityService(context, User.class);
 userService.save(new User("user #1"));
 ```
 
@@ -61,7 +68,7 @@ This snippet will save a new user into the User table and return its primary key
 Being able to save data you also want to retrieve it again from the database. You can do it with the generated ContentProvider, any standard mechanism you know by Android or use the EntityService to directly get a entity object.
 
 ```Java
-EntityService userService = new EntityService(this, User.class);
+EntityService userService = new EntityService(context, User.class);
 List<User> allUsers = userService.get();
 ```
 
