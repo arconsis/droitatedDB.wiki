@@ -10,7 +10,7 @@ buildscript {
   }
   dependencies {
     classpath 'com.android.tools.build:gradle:1.5.0'
-    classpath 'com.neenbedankt.gradle.plugins:android-apt:1.4'
+    classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
   }
 }
 allprojects {
@@ -37,8 +37,8 @@ apt {
 }
 // add the droitatedDB dependencies
 dependencies {
-  apt 'org.droitateddb:processor:0.1.6'
-  compile 'org.droitateddb:api:0.1.6'
+  apt 'org.droitateddb:processor:0.1.9'
+  compile 'org.droitateddb:api:0.1.9'
   // ... more dependencies
 }
  ```
