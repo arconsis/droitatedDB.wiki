@@ -53,7 +53,6 @@ After this you can create a simple instance of the User class, give it some data
 ```Java
 EntityService userService = new EntityService(this, User.class);
 userService.save(new User("user #1"));
-userService.close();
 ```
 
 This snippet will save a new user into the User table and return its primary key. The primary key will also be set to the given POJO, which has in this case no effect. 
@@ -64,7 +63,6 @@ Being able to save data you also want to retrieve it again from the database. Yo
 ```Java
 EntityService userService = new EntityService(this, User.class);
 List<User> allUsers = userService.get();
-userService.close();
 ```
 
 With this simple snippet you can load all users previously saved as User objects from the database. 
